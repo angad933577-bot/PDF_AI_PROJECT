@@ -1,0 +1,21 @@
+# Environment variables (API keys)
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Local vector database
+chroma_db/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PDF files (personal / local documents)
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
